@@ -1,2 +1,3 @@
 # earwaxcandy.com
-earwaxcandy streamer website
+
+Streamer website for earwaxcandy. Hosted on GitHub Pages.
